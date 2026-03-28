@@ -1,0 +1,290 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>11/2/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Feb 20 10:17:29 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>257 seconds (257987 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.qa.tests.AddToCartTests.Method3()'><b>Method3</b><br>Test class: com.qa.tests.AddToCartTests<br>Test method: Verify that Total Purchase Amount shows the summed up amount of all the selected products</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: Cached elements &apos;By.xpath: //*[@resource-id=&quot;com.androidsample.generalstore:id/productPrice&quot;]&apos; do not exist in DOM anymore
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.1&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [f6e89484-0d06-4037-89dd-42e8c82f2502, getElementText {id=00000000-0000-016f-ffff-ffff0000012b}]
+Capabilities {appium:app: C:\Users\razda\eclipse-work..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: C:\Users\chromedriver.exe, appium:databaseEnabled: false, appium:desired: {app: C:\Users\razda\eclipse-work..., automationName: UIAutomator2, chromedriverExecutable: C:\Users\chromedriver.exe, deviceName: Device1, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2220, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.75, appium:platformVersion: 16, appium:statBarHeight: 66, appium:takesScreenshot: true, appium:viewportRect: {height: 2154, left: 0, top: 66, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Element: [[AndroidDriver:  on ANDROID (f6e89484-0d06-4037-89dd-42e8c82f2502)] -&gt; xpath: //*[@resource-id=&quot;com.androidsample.generalstore:id/productPrice&quot;]]
+Session ID: f6e89484-0d06-4037-89dd-42e8c82f2502
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
+	at com.qa.tests.AddToCartTests.Method3(AddToCartTests.java:173)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1878871053", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1878871053'><pre>org.openqa.selenium.StaleElementReferenceException: Cached elements &apos;By.xpath: //*[@resource-id=&quot;com.androidsample.generalstore:id/productPrice&quot;]&apos; do not exist in DOM anymore
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.1&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [f6e89484-0d06-4037-89dd-42e8c82f2502, getElementText {id=00000000-0000-016f-ffff-ffff0000012b}]
+Capabilities {appium:app: C:\Users\razda\eclipse-work..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: C:\Users\chromedriver.exe, appium:databaseEnabled: false, appium:desired: {app: C:\Users\razda\eclipse-work..., automationName: UIAutomator2, chromedriverExecutable: C:\Users\chromedriver.exe, deviceName: Device1, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2220, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.75, appium:platformVersion: 16, appium:statBarHeight: 66, appium:takesScreenshot: true, appium:viewportRect: {height: 2154, left: 0, top: 66, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Element: [[AndroidDriver:  on ANDROID (f6e89484-0d06-4037-89dd-42e8c82f2502)] -&gt; xpath: //*[@resource-id=&quot;com.androidsample.generalstore:id/productPrice&quot;]]
+Session ID: f6e89484-0d06-4037-89dd-42e8c82f2502
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
+	at com.qa.tests.AddToCartTests.Method3(AddToCartTests.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>5</td>
+<td>com.qa.tests.AddToCartTests@7b2bbc3</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTests.Method3()'><b>Method3</b><br>Test class: com.qa.tests.LoginTests<br>Test method: Verify that system generates a validation message as below when clicking on Let’s Shop button without entering value in Name textbox 'Please enter your name'.</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	expected [Please enter your name1] but found [Please enter your name]
+	at com.qa.tests.LoginTests.Method3(LoginTests.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1353756631", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1353756631'><pre>java.lang.AssertionError: The following asserts failed:
+	expected [Please enter your name1] but found [Please enter your name]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:47)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:31)
+	at com.qa.tests.LoginTests.Method3(LoginTests.java:100)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>com.qa.tests.LoginTests@6f1de4c7</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.qa.tests.LoginTests.Method2()'><b>Method2</b><br>Test class: com.qa.tests.LoginTests<br>Test method: Verify that user lands on Products page provided user enters valid value and selection for all the required elements on Form page followed by click on Lets Go button<br>Parameters: Amit, Algeria, Male</td>
+<td></td>
+<td>9</td>
+<td>com.qa.tests.LoginTests@6f1de4c7</td></tr>
+<tr>
+<td title='com.qa.tests.AddToCartTests.Method2()'><b>Method2</b><br>Test class: com.qa.tests.AddToCartTests<br>Test method: Verify that user gets all the selected products on Cart page as per the selection made on Products page</td>
+<td></td>
+<td>4</td>
+<td>com.qa.tests.AddToCartTests@7b2bbc3</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTests.Method2()'><b>Method2</b><br>Test class: com.qa.tests.LoginTests<br>Test method: Verify that user lands on Products page provided user enters valid value and selection for all the required elements on Form page followed by click on Lets Go button<br>Parameters: Vishal, China, Female</td>
+<td></td>
+<td>22</td>
+<td>com.qa.tests.LoginTests@6f1de4c7</td></tr>
+<tr>
+<td title='com.qa.tests.ProductTests.Method3()'><b>Method3</b><br>Test class: com.qa.tests.ProductTests<br>Test method: Verify that user should be able to proceed to cart page successfully provided user has selected certain products on Products page</td>
+<td></td>
+<td>4</td>
+<td>com.qa.tests.ProductTests@48f2bd5b</td></tr>
+<tr>
+<td title='com.qa.tests.ProductTests.Method1()'><b>Method1</b><br>Test class: com.qa.tests.ProductTests<br>Test method: Verify that the Products page contains below mentioned fields and specifications : -
+
+Labels: -
+"Air Jorden 4 Retro"
+"Air Jorden 1 Mid SE"
+Price of Product1
+Price of Product2
+
+Buttons:-
+"Add To cart" button for Product1 and Product 2
+“Cart”
+“Cart Counter”</td>
+<td></td>
+<td>15</td>
+<td>com.qa.tests.ProductTests@48f2bd5b</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTests.Method1()'><b>Method1</b><br>Test class: com.qa.tests.LoginTests<br>Test method: Verify that the Form page contains below mentioned fields : -
+
+Labels: -
+"Select the country where you want to shop"
+"Your Name"
+"Gender"
+
+Textboxes:-
+"First Name" textbox
+"Last Name" textbox
+"Email" textbox
+"Password" textbox
+"Confirm Password" textbox
+
+Drop-downs:-
+Country 
+
+Gender radio boxes: -
+Male
+Female
+
+Buttons:-
+"Let’s Shop" button</td>
+<td></td>
+<td>6</td>
+<td>com.qa.tests.LoginTests@6f1de4c7</td></tr>
+<tr>
+<td title='com.qa.tests.ProductTests.Method4()'><b>Method4</b><br>Test class: com.qa.tests.ProductTests<br>Test method: Verify that user gets an error message as "Please add some product at first" provided proceeds to cart page without selecting any products on Products page</td>
+<td></td>
+<td>2</td>
+<td>com.qa.tests.ProductTests@48f2bd5b</td></tr>
+<tr>
+<td title='com.qa.tests.AddToCartTests.Method4()'><b>Method4</b><br>Test class: com.qa.tests.AddToCartTests<br>Test method: Verify that user gets popup with message as below with button to close the same 'Terms of Conditions' provided user long presses the “Read our terms and condition” button. Additionally, user should be able to close the same on clicking the CLOSE button.</td>
+<td></td>
+<td>9</td>
+<td>com.qa.tests.AddToCartTests@7b2bbc3</td></tr>
+<tr>
+<td title='com.qa.tests.AddToCartTests.Method1()'><b>Method1</b><br>Test class: com.qa.tests.AddToCartTests<br>Test method: Verify that user gets below mentioned labels/Fields on "Cart' webpage : -
+
+1- Cart label
+2- Checkbox with label as “Send me a e-mail on discounts related to selected products in future”
+3- Button with label as Visit to the website to complete the purchase
+4- Button with label as “Please read our terms and conditions”</td>
+<td></td>
+<td>16</td>
+<td>com.qa.tests.AddToCartTests@7b2bbc3</td></tr>
+<tr>
+<td title='com.qa.tests.AddToCartTests.Method5()'><b>Method5</b><br>Test class: com.qa.tests.AddToCartTests<br>Test method: Verify that user lands on in-app browser with page url = google.co.in provided user clicks on Button with label as Visit to the website to complete the purchase</td>
+<td></td>
+<td>38</td>
+<td>com.qa.tests.AddToCartTests@7b2bbc3</td></tr>
+<tr>
+<td title='com.qa.tests.ProductTests.Method2()'><b>Method2</b><br>Test class: com.qa.tests.ProductTests<br>Test method: Verify that user gets should get the counter updated based on the product selection made</td>
+<td></td>
+<td>3</td>
+<td>com.qa.tests.ProductTests@48f2bd5b</td></tr>
+</table><p>
+</body>
+</html>
